@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Library Management System ",
+        "message": "Library Management System",
         "status": "Running Successfully"
     })
 
